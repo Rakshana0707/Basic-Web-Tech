@@ -1,0 +1,81 @@
+<html>
+
+<script>
+
+function func()
+{
+if ((myform.txt1.value == "Rakshana") && (myform.pwd.value == "raksh0707"))
+{
+window.open("main.html")
+}
+else 
+{
+window.alert("INCORRECT PASSWORD/USERNAME")
+}
+
+}
+
+</script>
+
+<style>
+        .in {
+            border-radius: 15px;
+            padding: 10px;
+            border: 3px solid;
+
+            width: 350px;
+        }
+</style>
+
+<style>
+h1 {font - family :  Lucida Console; color: 078491}
+</style>
+
+<style>
+h2 {font - family :  Georgia, serif; color: bf1687}
+</style>
+
+
+<h2> <img src = "logo.jpg" align = left height = 35 widht = 45> &nbsp  TripSync </h2>
+
+<h1> Welcome Back </h1>
+<h3> Please enter login details below... </h3>
+
+<br>
+<center>
+<form name = myform target = frame1>
+Enter Name: &nbsp&nbsp
+<input type = "text" name = txt1 class = in>
+
+<br><br>
+
+Enter Password: &nbsp&nbsp
+<input type = "password" name = pwd class = in>
+
+<br><br>
+
+<input type = "button" name = bt value = "Submit" onClick = func()>
+
+</form>
+</center>
+
+<p align = right> 
+<a href = "url"> Forget password?  </a>
+</p>
+
+<br>
+<center>
+
+<input type = "button" value = "Sign in" class = in style = "background-color:2443df; border: none; color: white;">
+
+<br><br>
+--------------- Or continue ---------------
+<br><br>
+<input type = "button" value = "Continue with Google" class = in style = "background-color:white; border: 2; color: black;">
+
+</center>
+
+
+
+
+</html>
